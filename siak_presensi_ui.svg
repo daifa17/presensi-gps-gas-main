@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 880" width="1340" height="880" style="background:#06101e; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;">
+  <defs>
+    <!-- Filter Bayangan Kartu -->
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <filter id="glowLime" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#c6f432" flood-opacity="0.5"/>
+    </filter>
+    <!-- Gradien Peta & Kamera -->
+    <linearGradient id="mapGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#143156"/>
+      <stop offset="100%" stop-color="#0d213d"/>
+    </linearGradient>
+    <linearGradient id="cameraGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08182b"/>
+      <stop offset="100%" stop-color="#040d18"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ========================================== -->
+  <!-- FRAME 1: LAYAR LOGIN MAHASISWA             -->
+  <!-- ========================================== -->
+  <g id="Frame-1-Layar-Login" transform="translate(40, 40)">
+    <!-- Body Frame iPhone (380 x 800) -->
+    <rect width="380" height="800" rx="36" fill="#0b1f3a" stroke="#1f3c66" stroke-width="2" filter="url(#shadow)"/>
+    
+    <!-- Dynamic Island / Top Notch -->
+    <rect x="135" y="14" width="110" height="26" rx="13" fill="#050e1a"/>
+
+    <!-- Status Bar Jam -->
+    <text x="36" y="32" fill="#e9eef7" font-size="13" font-weight="700">08:00</text>
+    <text x="314" y="32" fill="#9fb0c9" font-size="12">5G 100%</text>
+
+    <!-- Header & Logo Kampus -->
+    <g transform="translate(30, 90)">
+      <rect width="44" height="44" rx="12" fill="#c6f432"/>
+      <text x="22" y="29" fill="#0b1f3a" font-size="22" font-weight="900" text-anchor="middle">U</text>
+      <text x="58" y="22" fill="#e9eef7" font-size="18" font-weight="800">SIAK UFD</text>
+      <text x="58" y="38" fill="#9fb0c9" font-size="12" font-weight="500">Sistem Informasi Akademik</text>
+    </g>
+
+    <!-- Judul Halaman -->
+    <text x="30" y="195" fill="#e9eef7" font-size="24" font-weight="800">Presensi Kuliah</text>
+    <text x="30" y="220" fill="#9fb0c9" font-size="13">Masuk dengan NIM &amp; PIN mahasiswa Anda</text>
+
+    <!-- Form Input: NIM -->
+    <g transform="translate(30, 255)">
+      <text x="0" y="0" fill="#9fb0c9" font-size="12" font-weight="700">NIM MAHASISWA</text>
+      <rect y="10" width="320" height="52" rx="14" fill="#10284a" stroke="#1f3c66" stroke-width="1.5"/>
+      <text x="16" y="42" fill="#e9eef7" font-size="15" font-weight="600">2024001</text>
+    </g>
+
+    <!-- Form Input: PIN -->
+    <g transform="translate(30, 345)">
+      <text x="0" y="0" fill="#9fb0c9" font-size="12" font-weight="700">PIN KEAMANAN (6 DIGIT)</text>
+      <rect y="10" width="320" height="52" rx="14" fill="#10284a" stroke="#1f3c66" stroke-width="1.5"/>
+      <text x="16" y="44" fill="#c6f432" font-size="20" letter-spacing="4">••••••</text>
+    </g>
+
+    <!-- Info Kehadiran Kampus -->
+    <g transform="translate(30, 445)">
+      <rect width="320" height="74" rx="14" fill="#132c50" stroke="#1f3c66" stroke-width="1"/>
+      <text x="16" y="28" fill="#c6f432" font-size="12" font-weight="700">PERSYARATAN PRESENSI</text>
+      <text x="16" y="48" fill="#e9eef7" font-size="12">1. Wajib aktifkan GPS dalam radius 150m kampus</text>
+      <text x="16" y="64" fill="#e9eef7" font-size="12">2. Wajib foto selfie di dalam ruang kelas</text>
+    </g>
+
+    <!-- Tombol Masuk -->
+    <g transform="translate(30, 680)">
+      <rect width="320" height="54" rx="16" fill="#c6f432" filter="url(#glowLime)"/>
+      <text x="160" y="33" fill="#0b1f3a" font-size="16" font-weight="800" text-anchor="middle">MASUK PRESENSI</text>
+    </g>
+
+    <!-- Footer -->
+    <text x="190" y="770" fill="#5b6b82" font-size="11" text-anchor="middle">Biro Administrasi Akademik &amp; Kemahasiswaan (BAK)</text>
+  </g>
+
+
+  <!-- ========================================== -->
+  <!-- FRAME 2: LAYAR PRESENSI (GPS & SELFIE)     -->
+  <!-- ========================================== -->
+  <g id="Frame-2-Layar-Presensi" transform="translate(480, 40)">
+    <!-- Body Frame iPhone (380 x 800) -->
+    <rect width="380" height="800" rx="36" fill="#0b1f3a" stroke="#1f3c66" stroke-width="2" filter="url(#shadow)"/>
+    
+    <!-- Dynamic Island -->
+    <rect x="135" y="14" width="110" height="26" rx="13" fill="#050e1a"/>
+
+    <!-- Status Bar Jam -->
+    <text x="36" y="32" fill="#e9eef7" font-size="13" font-weight="700">08:15</text>
+    <text x="314" y="32" fill="#9fb0c9" font-size="12">5G 98%</text>
+
+    <!-- Kartu Profil Mahasiswa -->
+    <g transform="translate(24, 60)">
+      <rect width="332" height="72" rx="16" fill="#10284a" stroke="#1f3c66" stroke-width="1.2"/>
+      <circle cx="36" cy="36" r="20" fill="#132c50"/>
+      <text x="36" y="42" fill="#c6f432" font-size="16" font-weight="800" text-anchor="middle">AF</text>
+      <text x="68" y="30" fill="#e9eef7" font-size="15" font-weight="800">Ahmad Farhan</text>
+      <text x="68" y="48" fill="#9fb0c9" font-size="12">Teknik Informatika · NIM 2024001</text>
+    </g>
+
+    <!-- Dropdown Pilihan Mata Kuliah Hari Ini -->
+    <g transform="translate(24, 144)">
+      <text x="0" y="0" fill="#9fb0c9" font-size="11" font-weight="700">MATA KULIAH HARI INI</text>
+      <rect y="8" width="332" height="58" rx="14" fill="#10284a" stroke="#c6f432" stroke-width="1.5"/>
+      <text x="14" y="32" fill="#c6f432" font-size="11" font-weight="700">TI101 · 3 SKS</text>
+      <text x="14" y="50" fill="#e9eef7" font-size="14" font-weight="800">Basis Data (Senin, 08:00 - Lab 1)</text>
+      <!-- Ikon Panah Dropdown -->
+      <path d="M 305 34 L 312 42 L 319 34" fill="none" stroke="#c6f432" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Peta Geofence Radius Kampus -->
+    <g transform="translate(24, 230)">
+      <rect width="332" height="175" rx="16" fill="url(#mapGrad)" stroke="#1f3c66" stroke-width="1.2"/>
+      <!-- Grid Garis Peta -->
+      <path d="M 0 50 L 332 50 M 0 110 L 332 110 M 80 0 L 80 175 M 220 0 L 220 175" stroke="#1f3c66" stroke-width="1" opacity="0.4"/>
+      <!-- Lingkaran Radius Geofence Kampus 150m -->
+      <circle cx="166" cy="85" r="54" fill="#c6f432" fill-opacity="0.12" stroke="#c6f432" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <!-- Titik Kampus (Pusat) -->
+      <circle cx="166" cy="85" r="7" fill="#c6f432"/>
+      <circle cx="166" cy="85" r="3" fill="#0b1f3a"/>
+      <!-- Titik Posisi Mahasiswa (GPS) -->
+      <circle cx="180" cy="76" r="6" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+      <!-- Badge Status Radius -->
+      <rect x="12" y="136" width="308" height="28" rx="8" fill="#0b1f3a" fill-opacity="0.9"/>
+      <circle cx="24" cy="150" r="4" fill="#c6f432"/>
+      <text x="34" y="154" fill="#c6f432" font-size="11" font-weight="700">Dalam Radius Kampus (Jarak: 25 m · Akurasi ±8 m)</text>
+    </g>
+
+    <!-- Viewport Kamera Selfie -->
+    <g transform="translate(24, 420)">
+      <rect width="332" height="220" rx="16" fill="url(#cameraGrad)" stroke="#1f3c66" stroke-width="1.2"/>
+      <!-- Bingkai Panduan Wajah (Oval Putus-putus) -->
+      <ellipse cx="166" cy="100" rx="55" ry="70" fill="none" stroke="#c6f432" stroke-width="2" stroke-dasharray="6 4" opacity="0.8"/>
+      <!-- Watermark Cap Waktu & NIM -->
+      <rect x="0" y="190" width="332" height="30" rx="0" fill="#000000" fill-opacity="0.6"/>
+      <text x="14" y="210" fill="#e9eef7" font-size="11">2024-11-10 08:15:30 · NIM 2024001 · GPS OK</text>
+      <!-- Tombol Bidik Kamera -->
+      <circle cx="166" cy="165" r="18" fill="#ffffff" stroke="#c6f432" stroke-width="3"/>
+      <circle cx="166" cy="165" r="13" fill="#0b1f3a"/>
+    </g>
+
+    <!-- Tombol Utama Hadir Kuliah -->
+    <g transform="translate(24, 665)">
+      <rect width="332" height="54" rx="16" fill="#c6f432" filter="url(#glowLime)"/>
+      <text x="166" y="33" fill="#0b1f3a" font-size="15" font-weight="800" text-anchor="middle">AMBIL FOTO &amp; HADIR KULIAH</text>
+    </g>
+
+    <!-- Keterangan Status -->
+    <text x="190" y="750" fill="#9fb0c9" font-size="11" text-anchor="middle">Presensi otomatis masuk ke komponen nilai FRS</text>
+  </g>
+
+
+  <!-- ========================================== -->
+  <!-- FRAME 3: MODAL POP-UP SUKSES               -->
+  <!-- ========================================== -->
+  <g id="Frame-3-Modal-Sukses" transform="translate(920, 40)">
+    <!-- Body Frame iPhone (380 x 800) -->
+    <rect width="380" height="800" rx="36" fill="#0b1f3a" stroke="#1f3c66" stroke-width="2" filter="url(#shadow)"/>
+    
+    <!-- Dynamic Island -->
+    <rect x="135" y="14" width="110" height="26" rx="13" fill="#050e1a"/>
+
+    <!-- Latar Belakang Redup (Backdrop) -->
+    <rect width="380" height="800" rx="36" fill="#050e1a" fill-opacity="0.75"/>
+
+    <!-- Kartu Dialog Modal Pop-up (Tengah) -->
+    <g transform="translate(30, 200)">
+      <rect width="320" height="420" rx="24" fill="#10284a" stroke="#1f3c66" stroke-width="1.5" filter="url(#shadow)"/>
+      
+      <!-- Lingkaran Centang Sukses -->
+      <circle cx="160" cy="65" r="34" fill="#c6f432"/>
+      <path d="M 148 65 L 157 74 L 174 56" fill="none" stroke="#0b1f3a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Teks Sukses -->
+      <text x="160" y="130" fill="#e9eef7" font-size="20" font-weight="800" text-anchor="middle">Presensi Tercatat!</text>
+      <rect x="95" y="145" width="130" height="26" rx="13" fill="#132c50"/>
+      <text x="160" y="162" fill="#c6f432" font-size="12" font-weight="800" text-anchor="middle">STATUS: TEPAT WAKTU</text>
+
+      <!-- Detail Rekap Presensi -->
+      <g transform="translate(24, 195)">
+        <text x="0" y="0" fill="#9fb0c9" font-size="12">Mata Kuliah</text>
+        <text x="272" y="0" fill="#e9eef7" font-size="12" font-weight="700" text-anchor="end">TI101 Basis Data</text>
+
+        <text x="0" y="24" fill="#9fb0c9" font-size="12">Waktu Hadir</text>
+        <text x="272" y="24" fill="#e9eef7" font-size="12" font-weight="700" text-anchor="end">08:15:30 WIB</text>
+
+        <text x="0" y="48" fill="#9fb0c9" font-size="12">Lokasi GPS</text>
+        <text x="272" y="48" fill="#e9eef7" font-size="12" font-weight="700" text-anchor="end">25 m dari Kampus</text>
+
+        <text x="0" y="72" fill="#9fb0c9" font-size="12">Nilai Absen FRS</text>
+        <text x="272" y="72" fill="#c6f432" font-size="12" font-weight="800" text-anchor="end">+7.14% (Akumulasi)</text>
+      </g>
+
+      <!-- Garis Pemisah -->
+      <line x1="24" y1="290" x2="296" y2="290" stroke="#1f3c66" stroke-width="1"/>
+
+      <!-- Tombol Selesai -->
+      <g transform="translate(24, 320)">
+        <rect width="272" height="50" rx="14" fill="#c6f432" filter="url(#glowLime)"/>
+        <text x="136" y="31" fill="#0b1f3a" font-size="15" font-weight="800" text-anchor="middle">SELESAI</text>
+      </g>
+    </g>
+  </g>
+</svg>
+
